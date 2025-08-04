@@ -1,0 +1,11 @@
+# Frontend (React)
+front/node_modules/
+front/.env
+front/build/
+front/.DS_Store
+
+# Backend (Laravel)
+back/vendor/
+back/.env
+back/storage/logs/
+back/bootstrap/cache/
